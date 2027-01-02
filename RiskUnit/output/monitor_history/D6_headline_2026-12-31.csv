@@ -1,0 +1,136 @@
+driver,target_id,year,channel,delta
+brent,fr1:balance_n,2026,"FR1 multiplikatoru (Brent +10, xətti miqyas)",515.989
+brent,fr1:balance_n,2026,MicroUnit zənciri FR1→… (brent),520.844
+brent,fr1:balance_n,2027,"FR1 multiplikatoru (Brent +10, xətti miqyas)",278.285
+brent,fr1:balance_n,2027,MicroUnit zənciri FR1→… (brent),277.531
+brent,fr1:balance_n,2028,"FR1 multiplikatoru (Brent +10, xətti miqyas)",150.669
+brent,fr1:balance_n,2028,MicroUnit zənciri FR1→… (brent),152.21
+brent,fr1:balance_n,2029,"FR1 multiplikatoru (Brent +10, xətti miqyas)",102.455
+brent,fr1:balance_n,2029,MicroUnit zənciri FR1→… (brent),105.383
+brent,fr1:balance_n,2030,"FR1 multiplikatoru (Brent +10, xətti miqyas)",40.2346
+brent,fr1:balance_n,2030,MicroUnit zənciri FR1→… (brent),51.3538
+brent,fr1:gdp_n,2026,MicroUnit zənciri FR1→… (brent),9565.79
+brent,fr1:gdp_n,2027,MicroUnit zənciri FR1→… (brent),7565.86
+brent,fr1:gdp_n,2028,MicroUnit zənciri FR1→… (brent),8065.7
+brent,fr1:gdp_n,2029,MicroUnit zənciri FR1→… (brent),8699.45
+brent,fr1:gdp_n,2030,MicroUnit zənciri FR1→… (brent),8681.58
+brent,fr1:infl,2026,"FR1 multiplikatoru (Brent +10, xətti miqyas)",0.230347
+brent,fr1:infl,2026,MicroUnit zənciri FR1→… (brent),0.219624
+brent,fr1:infl,2026,RU: Brent → idxal (ərzaq daxil) qiymətləri → İQİ (vahid ötürmə 'cpi_ext'),2.76246
+brent,fr1:infl,2026,RU: R01 investisiya reaksiyasının İQİ təsiri,0
+brent,fr1:infl,2027,"FR1 multiplikatoru (Brent +10, xətti miqyas)",0.0340163
+brent,fr1:infl,2027,MicroUnit zənciri FR1→… (brent),-0.00638737
+brent,fr1:infl,2027,RU: Brent → idxal (ərzaq daxil) qiymətləri → İQİ (vahid ötürmə 'cpi_ext'),0.870639
+brent,fr1:infl,2027,RU: R01 investisiya reaksiyasının İQİ təsiri,0.429568
+brent,fr1:infl,2028,"FR1 multiplikatoru (Brent +10, xətti miqyas)",0.0335045
+brent,fr1:infl,2028,MicroUnit zənciri FR1→… (brent),0.0395779
+brent,fr1:infl,2028,RU: Brent → idxal (ərzaq daxil) qiymətləri → İQİ (vahid ötürmə 'cpi_ext'),-0.090095
+brent,fr1:infl,2028,RU: R01 investisiya reaksiyasının İQİ təsiri,0.0169468
+brent,fr1:infl,2029,"FR1 multiplikatoru (Brent +10, xətti miqyas)",0.0176904
+brent,fr1:infl,2029,MicroUnit zənciri FR1→… (brent),0.0170235
+brent,fr1:infl,2029,RU: Brent → idxal (ərzaq daxil) qiymətləri → İQİ (vahid ötürmə 'cpi_ext'),0.0583868
+brent,fr1:infl,2029,RU: R01 investisiya reaksiyasının İQİ təsiri,0.0425023
+brent,fr1:infl,2030,"FR1 multiplikatoru (Brent +10, xətti miqyas)",0.0144957
+brent,fr1:infl,2030,MicroUnit zənciri FR1→… (brent),0.00520439
+brent,fr1:infl,2030,RU: Brent → idxal (ərzaq daxil) qiymətləri → İQİ (vahid ötürmə 'cpi_ext'),-0.122499
+brent,fr1:infl,2030,RU: R01 investisiya reaksiyasının İQİ təsiri,0.0143602
+brent,fr1:rev_tot_n,2026,MicroUnit zənciri FR1→… (brent),4389.98
+brent,fr1:rev_tot_n,2027,MicroUnit zənciri FR1→… (brent),3616.46
+brent,fr1:rev_tot_n,2028,MicroUnit zənciri FR1→… (brent),3942.25
+brent,fr1:rev_tot_n,2029,MicroUnit zənciri FR1→… (brent),4169.87
+brent,fr1:rev_tot_n,2030,MicroUnit zənciri FR1→… (brent),4184.23
+brent,fr1:rgdp,2026,"FR1 multiplikatoru (Brent +10, xətti miqyas)",320.523
+brent,fr1:rgdp,2026,MicroUnit zənciri FR1→… (brent),306.263
+brent,fr1:rgdp,2027,"FR1 multiplikatoru (Brent +10, xətti miqyas)",104.858
+brent,fr1:rgdp,2027,MicroUnit zənciri FR1→… (brent),64.6668
+brent,fr1:rgdp,2028,"FR1 multiplikatoru (Brent +10, xətti miqyas)",-22.8981
+brent,fr1:rgdp,2028,MicroUnit zənciri FR1→… (brent),-39.6535
+brent,fr1:rgdp,2029,"FR1 multiplikatoru (Brent +10, xətti miqyas)",-20.9173
+brent,fr1:rgdp,2029,MicroUnit zənciri FR1→… (brent),-38.2695
+brent,fr1:rgdp,2030,"FR1 multiplikatoru (Brent +10, xətti miqyas)",-99.6134
+brent,fr1:rgdp,2030,MicroUnit zənciri FR1→… (brent),-131.714
+brent,fr1:rgdpnon,2026,"FR1 multiplikatoru (Brent +10, xətti miqyas)",354.154
+brent,fr1:rgdpnon,2026,MicroUnit zənciri FR1→… (brent),338.397
+brent,fr1:rgdpnon,2026,RU: R01 prosiklik investisiya reaksiyası (FR1-dən artıq hissə; simulate ilə eyni),0
+brent,fr1:rgdpnon,2027,"FR1 multiplikatoru (Brent +10, xətti miqyas)",348.433
+brent,fr1:rgdpnon,2027,MicroUnit zənciri FR1→… (brent),344.423
+brent,fr1:rgdpnon,2027,RU: R01 prosiklik investisiya reaksiyası (FR1-dən artıq hissə; simulate ilə eyni),694.886
+brent,fr1:rgdpnon,2028,"FR1 multiplikatoru (Brent +10, xətti miqyas)",436.387
+brent,fr1:rgdpnon,2028,MicroUnit zənciri FR1→… (brent),426.229
+brent,fr1:rgdpnon,2028,RU: R01 prosiklik investisiya reaksiyası (FR1-dən artıq hissə; simulate ilə eyni),754.054
+brent,fr1:rgdpnon,2029,"FR1 multiplikatoru (Brent +10, xətti miqyas)",488.515
+brent,fr1:rgdpnon,2029,MicroUnit zənciri FR1→… (brent),476.824
+brent,fr1:rgdpnon,2029,RU: R01 prosiklik investisiya reaksiyası (FR1-dən artıq hissə; simulate ilə eyni),865.642
+brent,fr1:rgdpnon,2030,"FR1 multiplikatoru (Brent +10, xətti miqyas)",514.046
+brent,fr1:rgdpnon,2030,MicroUnit zənciri FR1→… (brent),506.869
+brent,fr1:rgdpnon,2030,RU: R01 prosiklik investisiya reaksiyası (FR1-dən artıq hissə; simulate ilə eyni),929.453
+brent,mx:ca_gdp_ratio,2026,OxLon: Brent lo80/hi80 elastikliyi (ÜDM sabit),10.4852
+brent,mx:ca_gdp_ratio,2027,OxLon: Brent lo80/hi80 elastikliyi (ÜDM sabit),6.65579
+brent,mx:ca_gdp_ratio,2028,OxLon: Brent lo80/hi80 elastikliyi (ÜDM sabit),5.77073
+brent,mx:ca_gdp_ratio,2029,OxLon: Brent lo80/hi80 elastikliyi (ÜDM sabit),5.34467
+brent,mx:ca_gdp_ratio,2030,OxLon: Brent lo80/hi80 elastikliyi (ÜDM sabit),4.85522
+brent,mx:current_account,2026,OxLon: Brent lo80/hi80 ssenarilərindən cari hesab elastikliyi,8726.3
+brent,mx:current_account,2027,OxLon: Brent lo80/hi80 ssenarilərindən cari hesab elastikliyi,6093.22
+brent,mx:current_account,2028,OxLon: Brent lo80/hi80 ssenarilərindən cari hesab elastikliyi,5842.26
+brent,mx:current_account,2029,OxLon: Brent lo80/hi80 ssenarilərindən cari hesab elastikliyi,6060.9
+brent,mx:current_account,2030,OxLon: Brent lo80/hi80 ssenarilərindən cari hesab elastikliyi,6137.8
+budget_execution,fr1:rev_tot_n,2026,icra tempi (Yanvar–ay icrası / ötən ay payı; mövsümilik nəzərə alınmır),-309.113
+cpi,fr1:infl,2026,müşahidə hesabı (Yanvar–ay faktiki; qalan aylarda son templər saxlanılır),0.18309
+dsk_gdp,fr1:rgdp,2026,müşahidə hesabı (Yanvar–ay faktiki; qalan aylarda son templər saxlanılır),1.85844
+dsk_gdp_nonoil,fr1:rgdpnon,2026,müşahidə hesabı (Yanvar–ay faktiki; qalan aylarda son templər saxlanılır),2.63887
+eur_usd,sofaz:assets_usd,2026,ARDNF EUR mövqeyi × EUR/USD dəyişməsi (AMB kross-kursu),-860.582
+gold,sofaz:assets_usd,2026,"ARDNF qızıl payı × XAU dəyişməsi (AMB bülleteni, AZN; USD peqi)",-2457.65
+minwage,fr1:balance_n,2027,MicroUnit zənciri FR1→… (minwage),-97.8505
+minwage,fr1:balance_n,2028,MicroUnit zənciri FR1→… (minwage),-226.218
+minwage,fr1:balance_n,2029,MicroUnit zənciri FR1→… (minwage),-392.084
+minwage,fr1:balance_n,2030,MicroUnit zənciri FR1→… (minwage),-598.578
+minwage,fr1:gdp_n,2027,MicroUnit zənciri FR1→… (minwage),-1220.88
+minwage,fr1:gdp_n,2028,MicroUnit zənciri FR1→… (minwage),-2688.1
+minwage,fr1:gdp_n,2029,MicroUnit zənciri FR1→… (minwage),-4468.46
+minwage,fr1:gdp_n,2030,MicroUnit zənciri FR1→… (minwage),-6561.69
+minwage,fr1:infl,2027,MicroUnit zənciri FR1→… (minwage),-0.756094
+minwage,fr1:infl,2028,MicroUnit zənciri FR1→… (minwage),-0.755641
+minwage,fr1:infl,2029,MicroUnit zənciri FR1→… (minwage),-0.757741
+minwage,fr1:infl,2030,MicroUnit zənciri FR1→… (minwage),-0.760912
+minwage,fr1:rev_tot_n,2027,MicroUnit zənciri FR1→… (minwage),-318.989
+minwage,fr1:rev_tot_n,2028,MicroUnit zənciri FR1→… (minwage),-705.133
+minwage,fr1:rev_tot_n,2029,MicroUnit zənciri FR1→… (minwage),-1184.96
+minwage,fr1:rev_tot_n,2030,MicroUnit zənciri FR1→… (minwage),-1761.48
+minwage,fr1:rgdp,2027,MicroUnit zənciri FR1→… (minwage),-167.843
+minwage,fr1:rgdp,2028,MicroUnit zənciri FR1→… (minwage),-355.628
+minwage,fr1:rgdp,2029,MicroUnit zənciri FR1→… (minwage),-560.812
+minwage,fr1:rgdp,2030,MicroUnit zənciri FR1→… (minwage),-794.383
+minwage,fr1:rgdpnon,2027,MicroUnit zənciri FR1→… (minwage),-181.979
+minwage,fr1:rgdpnon,2028,MicroUnit zənciri FR1→… (minwage),-376.493
+minwage,fr1:rgdpnon,2029,MicroUnit zənciri FR1→… (minwage),-592.651
+minwage,fr1:rgdpnon,2030,MicroUnit zənciri FR1→… (minwage),-828.895
+policy_rate,fr1:balance_n,2026,MicroUnit zənciri FR1→… (polrate),-0.807265
+policy_rate,fr1:balance_n,2027,MicroUnit zənciri FR1→… (polrate),-9.38838
+policy_rate,fr1:balance_n,2028,MicroUnit zənciri FR1→… (polrate),-21.3331
+policy_rate,fr1:balance_n,2029,MicroUnit zənciri FR1→… (polrate),-25.0681
+policy_rate,fr1:balance_n,2030,MicroUnit zənciri FR1→… (polrate),-29.1804
+policy_rate,fr1:gdp_n,2026,MicroUnit zənciri FR1→… (polrate),-4.63242
+policy_rate,fr1:gdp_n,2027,MicroUnit zənciri FR1→… (polrate),-54.0009
+policy_rate,fr1:gdp_n,2028,MicroUnit zənciri FR1→… (polrate),-119.602
+policy_rate,fr1:gdp_n,2029,MicroUnit zənciri FR1→… (polrate),-132.789
+policy_rate,fr1:gdp_n,2030,MicroUnit zənciri FR1→… (polrate),-146.887
+policy_rate,fr1:infl,2026,MicroUnit zənciri FR1→… (polrate),-0.00113708
+policy_rate,fr1:infl,2027,MicroUnit zənciri FR1→… (polrate),-0.0106779
+policy_rate,fr1:infl,2028,MicroUnit zənciri FR1→… (polrate),-0.0117784
+policy_rate,fr1:infl,2029,MicroUnit zənciri FR1→… (polrate),0.000130282
+policy_rate,fr1:infl,2030,MicroUnit zənciri FR1→… (polrate),2.95395e-05
+policy_rate,fr1:rev_tot_n,2026,MicroUnit zənciri FR1→… (polrate),-2.27761
+policy_rate,fr1:rev_tot_n,2027,MicroUnit zənciri FR1→… (polrate),-26.3549
+policy_rate,fr1:rev_tot_n,2028,MicroUnit zənciri FR1→… (polrate),-58.364
+policy_rate,fr1:rev_tot_n,2029,MicroUnit zənciri FR1→… (polrate),-65.4465
+policy_rate,fr1:rev_tot_n,2030,MicroUnit zənciri FR1→… (polrate),-73.1099
+policy_rate,fr1:rgdp,2026,MicroUnit zənciri FR1→… (polrate),-1.58015
+policy_rate,fr1:rgdp,2027,MicroUnit zənciri FR1→… (polrate),-17.53
+policy_rate,fr1:rgdp,2028,MicroUnit zənciri FR1→… (polrate),-36.8817
+policy_rate,fr1:rgdp,2029,MicroUnit zənciri FR1→… (polrate),-38.3873
+policy_rate,fr1:rgdp,2030,MicroUnit zənciri FR1→… (polrate),-40.0254
+policy_rate,fr1:rgdpnon,2026,MicroUnit zənciri FR1→… (polrate),-1.74595
+policy_rate,fr1:rgdpnon,2027,MicroUnit zənciri FR1→… (polrate),-19.0315
+policy_rate,fr1:rgdpnon,2028,MicroUnit zənciri FR1→… (polrate),-39.6152
+policy_rate,fr1:rgdpnon,2029,MicroUnit zənciri FR1→… (polrate),-41.2848
+policy_rate,fr1:rgdpnon,2030,MicroUnit zənciri FR1→… (polrate),-42.9995
